@@ -1,0 +1,64 @@
+# Pneumonia Detection using Deep Learning
+
+This project implements a deep learning-based system for automatic pneumonia detection from chest X-ray images. Several neural network architectures were evaluated, including a Multilayer Perceptron (MLP), a Convolutional Neural Network (CNN), and ResNet18. A Streamlit application was developed to provide an interactive interface for image classification.
+
+## Features
+
+- Chest X-ray classification (Normal / Pneumonia)
+- CNN-based prediction
+- Prediction confidence score
+- Interactive Streamlit interface
+
+## Project Structure
+
+```
+PNEUMONIA_PROJECT/
+│── app.py                     # Streamlit application
+│── CNN.ipynb                  # Training and evaluation notebook
+│── pneumonia_dataset.ipynb    # Dataset preparation
+│── simple_cnn_pneumonia.pth   # Trained CNN model
+│── requirements.txt           # Python dependencies
+```
+
+## Installation
+
+Clone the repository and install the required packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Run the Application
+
+Start the Streamlit application:
+
+```bash
+python -m streamlit run app.py
+```
+
+The application will be available at:
+
+```
+http://localhost:8501
+```
+
+## Dataset
+
+The project uses the **Chest X-Ray Pneumonia** dataset, containing two classes:
+
+- Normal
+- Pneumonia
+
+## Technologies
+
+- Python
+- PyTorch
+- Streamlit
+- OpenCV
+- NumPy
+- Matplotlib
+
+## Results
+
+The developed CNN achieved high classification performance on the test dataset, demonstrating its effectiveness for automatic pneumonia detection from chest X-ray images.
+
